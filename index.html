@@ -103,7 +103,7 @@
   }
   @keyframes blink{50%{opacity:0;}}
 
-  .hero-tagline{margin-top:22px; color:var(--text-dim); font-size:14.5px; max-width:560px;}
+  .hero-tagline{margin-top:50px; color:var(--text-dim); font-size:14.5px; max-width:560px; text-align:center; margin-left:150px;}
   .hero-tagline strong{color:var(--text); font-weight:500;}
 
   /* ===== section shell ===== */
@@ -222,7 +222,7 @@
       </div>
       <div class="term-body" id="termBody"></div>
     </div>
-    <p class="hero-tagline">I'm <strong>Vincent Naje</strong> — I'm a backend-focused engineer passionate about crafting efficient, scalable, and centralized systems. I specialize in building robust database structures, seamless application logic, and administrative platforms designed to streamline complex workflows.</p>
+    <p class="hero-tagline">I'm <strong>Vincent Naje</strong> — I'm a web developer and mobile app developer passionate about creating efficient, scalable, and centralized solutions. I specialize in building robust database structures, seamless application logic, and administrative platforms designed to streamline complex workflows.</p>
   </div>
 
   <section id="projects">
@@ -309,7 +309,24 @@ low-latency user experience. </div>
           <a href="https://bucengresolve.vercel.app/">view source →</a>
         </div>
       </div>
+      <div class="project">
+              <div class="project-top">
+                <div class="project-name">Student Database Management System</div>
+              </div>
+              <div class="project-desc"> · Architected a comprehensive Student Academic Records Management System (SARMS), focusing on permanent academic history preservation, automated curriculum evaluation, and streamlined grade encoding for administrative staff.</div>
+              <div class="project-desc"> · Structured a complex relational database linking student profiles, enrollment histories, and grades, integrating strict audit trails and data persistence to ensure accurate, real-time academic tracking.</div>
+              <div class="project-stack">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Supabase</span>
+                <span class="tag">Postman</span>
+                <span class="tag">Vercel</span>
 
+              </div>
+              <div class="project-links">
+                <a href="https://college-of-tourism-management.vercel.app/">view source →</a>
+              </div>
+            </div>
     </div>
   </section>
 
@@ -363,11 +380,11 @@ low-latency user experience. </div>
   var body = document.getElementById('termBody');
   var script = [
     {type:'cmd', text:'whoami'},
-    {type:'out', html:'<strong>Vincent Naje</strong> — full stack &amp; mobile app developer'},
+    {type:'out', html:'<strong>Vincent Naje</strong> — Web Developer &amp; mobile app developer'},
     {type:'cmd', text:'curl -s api.vincent.dev/status'},
     {type:'out', html:'{ <span class="key">"status"</span>: <span class="str">"available"</span>, <span class="key">"focus"</span>: <span class="str">"backend systems, mobile apps, network administration, web development"</span> }'},
     {type:'cmd', text:'ls projects/'},
-    {type:'out', html:'Document_Monitoring_and_Archiving_System&nbsp;&nbsp;&nbsp;Registrar_and_Cashier_Queueing_System&nbsp;&nbsp;&nbsp;TARAMI:Terminology_for_Albay’s_Root_Accent_Mobile_Integration&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complaint_and_Ticketing_System'},
+    {type:'out', html:'Document_Monitoring_and_Archiving_System&nbsp;&nbsp;&nbsp;Registrar_and_Cashier_Queueing_System&nbsp;&nbsp;&nbsp;TARAMI:Terminology_for_Albay’s_Root_Accent_Mobile_Integration&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complaint_and_Ticketing_System&nbsp;&nbsp;Student_Management_System'},
   ];
 
   var i = 0;
